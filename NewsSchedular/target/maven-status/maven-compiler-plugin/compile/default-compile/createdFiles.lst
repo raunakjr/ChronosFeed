@@ -1,0 +1,8 @@
+com/example/demo/DemoApplication.class
+com/example/demo/service/EmailService.class
+com/example/demo/entity/Article.class
+com/example/demo/entity/Article$ArticleBuilder.class
+com/example/demo/Schedular/NewsScheduler.class
+com/example/demo/repository/ArticleRepository.class
+com/example/demo/controller/ArticleController.class
+com/example/demo/service/NewsService.class
